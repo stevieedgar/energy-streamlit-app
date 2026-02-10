@@ -1,24 +1,24 @@
 # Energy Streamlit App
 
 ## Description
-Ce projet permet d’analyser et de prédire la consommation énergétique à partir de données brutes.  
-Il inclut le prétraitement des données, l’analyse exploratoire, l’entraînement d’un modèle Random Forest, et une interface interactive via Streamlit.
+This project analyzes and predicts energy consumption from raw data.  
+It includes data preprocessing, exploratory data analysis, training a Random Forest model, and an interactive interface via Streamlit.
 
 ---
 
-## Structure du projet
-- `nettoyage.py` : Fusion et prétraitement des données brutes.
-- `eda_visualisation.py` : Analyse exploratoire et graphiques.
-- `train_model.py` : Entraînement du modèle Random Forest.
-- `app_demo.py` : Prototype interactif (Streamlit).
-- `rf_model_energy.pkl` : Modèle entraîné sauvegardé.
-- `donnees_propres.csv` : Données traitées.
-- `.gitignore` : Fichiers à ignorer dans Git.
+## Project Structure
+- `nettoyage.py` : Merges and preprocesses raw data.
+- `eda_visualisation.py` : Exploratory data analysis and visualizations.
+- `train_model.py` : Trains the Random Forest model.
+- `app_demo.py` : Interactive Streamlit prototype.
+- `rf_model_energy.pkl` : Saved trained model.
+- `donnees_propres.csv` : Cleaned data.
+- `.gitignore` : Files to ignore in Git.
 
 ---
 
-## Prérequis
+## Requirements
 - Python 3.9+
-- Bibliothèques Python :
+- Python libraries:
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn streamlit
