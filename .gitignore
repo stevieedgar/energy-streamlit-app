@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+donnees_propres.csv
+rf_model_energy.pkl
+*.png
+
